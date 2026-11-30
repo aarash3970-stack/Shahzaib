@@ -808,12 +808,12 @@
           <input id="formName" required placeholder="Your Name">
           <input id="formEmail" type="email" required placeholder="Email Address">
 
-          <select id="formService">
-            <option>Video Editing</option>
-            <option>Property Promotion</option>
-            <option>Influencer & Vlog Promotion</option>
-            <option>Brand Marketing</option>
-            <option>Other</option>
+          <select id="formService" name="service" required>
+            <option value="Video Editing" selected>Video Editing</option>
+            <option value="Property Promotion">Property Promotion</option>
+            <option value="Influencer & Vlog Promotion">Influencer &amp; Vlog Promotion</option>
+            <option value="Brand Marketing">Brand Marketing</option>
+            <option value="Other">Other</option>
           </select>
 
           <textarea id="formMessage" required rows="6" placeholder="Tell me about your project..."></textarea>
@@ -904,6 +904,25 @@
         height: 25px;
         flex-basis: 25px;
       }
+    }
+  </style>
+
+
+  <style id="contact-service-dropdown-fix">
+    /* Keep every contact-form service option readable in Chrome on Windows */
+    .contact-form #formService {
+      color: #f5f5f5 !important;
+      background-color: #191919 !important;
+      color-scheme: dark;
+      border: 1px solid rgba(255,255,255,.16);
+    }
+    .contact-form #formService option {
+      color: #f5f5f5 !important;
+      background-color: #191919 !important;
+    }
+    .contact-form #formService option:checked {
+      color: #ffffff !important;
+      background-color: #ed111b !important;
     }
   </style>
 
