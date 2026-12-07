@@ -330,7 +330,7 @@
     }
 
     /* =================================
-       SUBTLE HOVER EFFECT FOR CARDS
+       SMOOTH 6% HOVER EFFECT FOR CARDS
        ================================= */
 
     .card-grid > *,
@@ -338,10 +338,10 @@
     .pricing-grid > *,
     .testimonial-grid > * {
       transition:
-        transform 0.25s ease,
-        box-shadow 0.25s ease,
-        border-color 0.25s ease,
-        background 0.25s ease;
+        transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+        box-shadow 0.35s ease,
+        border-color 0.35s ease,
+        background 0.35s ease;
       transform-origin: center;
       will-change: transform;
     }
@@ -350,16 +350,17 @@
     .portfolio-grid > *:hover,
     .pricing-grid > *:hover,
     .testimonial-grid > *:hover {
-      transform: translateY(-4px) scale(1.025);
-      border-color: rgba(255, 20, 30, 0.55);
+      transform: translateY(-5px) scale(1.06);
+      border-color: rgba(255, 20, 30, 0.65);
       box-shadow:
-        0 12px 30px rgba(0, 0, 0, 0.35),
-        0 0 18px rgba(255, 20, 30, 0.10);
+        0 16px 35px rgba(0, 0, 0, 0.38),
+        0 12px 28px rgba(237, 17, 27, 0.20),
+        0 0 20px rgba(255, 20, 30, 0.12);
       position: relative;
       z-index: 2;
     }
 
-    /* Service-card hover stays subtle and does not disturb the layout */
+    /* Keep the existing subtle service-card highlight */
     .card-grid > *:hover {
       background: linear-gradient(
         145deg,
