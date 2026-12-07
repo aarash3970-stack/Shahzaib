@@ -953,7 +953,8 @@
     .service-dropdown-trigger[aria-expanded="true"] .service-dropdown-arrow { transform: rotate(180deg); }
     .service-dropdown-menu {
       position: absolute; top: calc(100% + 5px); left: 0; right: 0;
-      max-height: 270px; overflow-y: auto; padding: 5px;
+      max-height: 270px; overflow-y: auto; overflow-x: hidden; padding: 5px;
+      box-sizing: border-box;
       background: #191919; border: 1px solid rgba(255,255,255,.2); border-radius: 10px;
       box-shadow: 0 14px 35px rgba(0,0,0,.55); z-index: 1001;
       transform-origin: top center; animation: serviceMenuIn .22s ease both;
