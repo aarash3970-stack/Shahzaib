@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,6 +7,7 @@
   <meta name="theme-color" content="#080808">
   <title>Shahzaib | Professional Video Editor</title>
 
+  <!-- WhatsApp / Facebook link preview (Open Graph) -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Shahzaib">
   <meta property="og:title" content="Shahzaib | Professional Video Editor">
@@ -16,6 +16,7 @@
   <meta property="og:image" content="https://shahzaib.qd.je/assets/profile.jpg">
   <meta property="og:image:alt" content="Shahzaib — Professional Video Editor">
 
+  <!-- Large link preview for platforms that support Twitter Card metadata -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Shahzaib | Professional Video Editor">
   <meta name="twitter:description" content="Professional Video Editing, Cinematic Editing, Color Grading and Motion Graphics.">
@@ -27,6 +28,7 @@
   <link rel="stylesheet" href="style.css">
 
   <style>
+    /* New cinematic hero interface */
     .new-hero {
       min-height: 92vh;
       width: 100%;
@@ -35,7 +37,13 @@
       position: relative;
       overflow: hidden;
       padding: 80px 7%;
-      background: radial-gradient(circle at 90% 45%, rgba(255,0,0,.09), transparent 35%), #080808;
+      background:
+        radial-gradient(circle at 90% 45%, rgba(255,0,0,.09), transparent 35%),
+        #080808;
+    }
+
+    /* Cinematic background image: right side of the hero, behind Shahzaib's portrait */
+    .new-hero {
       isolation: isolate;
     }
 
@@ -50,9 +58,10 @@
       background-size: cover;
       background-position: center;
       background-repeat: no-repeat;
-      opacity: .30;
+      opacity: 0.30;
       z-index: 0;
       pointer-events: none;
+      /* Fade the image gently into the black text area */
       -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 24%);
       mask-image: linear-gradient(to right, transparent 0%, #000 24%);
     }
@@ -188,117 +197,6 @@
 
     .hero-link:hover { color: #fff; }
 
-    .hero-actions .liquid-glass-group {
-      position: relative;
-      isolation: isolate;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 4px;
-      flex-wrap: nowrap;
-      padding: 6px;
-      border: 1px solid rgba(255,255,255,.24);
-      border-radius: 999px;
-      overflow: hidden;
-      background: linear-gradient(145deg, rgba(255,255,255,.16), rgba(255,255,255,.035) 48%, rgba(255,255,255,.10)), rgba(255,255,255,.055);
-      -webkit-backdrop-filter: blur(30px) saturate(190%);
-      backdrop-filter: blur(30px) saturate(190%);
-      box-shadow: inset 0 1px 1px rgba(255,255,255,.32), inset 0 -1px 1px rgba(255,255,255,.06), 0 12px 34px rgba(0,0,0,.28), 0 0 0 1px rgba(255,255,255,.035);
-      transform: translateZ(0);
-      backface-visibility: hidden;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    .hero-actions .liquid-glass-group::before {
-      content: "";
-      position: absolute;
-      inset: 1px;
-      z-index: 0;
-      border-radius: inherit;
-      background: linear-gradient(115deg, rgba(255,255,255,.22) 0%, rgba(255,255,255,.055) 28%, transparent 54%, rgba(255,255,255,.05) 78%, rgba(255,255,255,.13) 100%);
-      pointer-events: none;
-    }
-
-    .hero-actions .liquid-glass-group .liquid-glass-indicator {
-      position: absolute;
-      z-index: 1;
-      top: 0;
-      left: 0;
-      width: 0;
-      height: 46px;
-      border: 1px solid rgba(255,255,255,.28);
-      border-radius: 999px;
-      opacity: 0;
-      pointer-events: none;
-      background: linear-gradient(135deg, rgba(255,255,255,.25), rgba(255,255,255,.075) 55%, rgba(255,255,255,.16)), rgba(255,255,255,.10);
-      box-shadow: inset 0 1px 1px rgba(255,255,255,.38), inset 0 -1px 1px rgba(255,255,255,.08), 0 3px 16px rgba(0,0,0,.16), 0 0 18px rgba(255,255,255,.08);
-      -webkit-backdrop-filter: blur(18px) saturate(190%);
-      backdrop-filter: blur(18px) saturate(190%);
-      transform: translate3d(0,0,0);
-      transition: transform .58s cubic-bezier(.22,1,.36,1), width .58s cubic-bezier(.22,1,.36,1), opacity .22s ease;
-      will-change: transform, width;
-    }
-
-    .hero-actions .liquid-glass-group .liquid-glass-indicator::before {
-      content: "";
-      position: absolute;
-      inset: 1px;
-      border-radius: inherit;
-      background: linear-gradient(110deg, rgba(255,255,255,.30), rgba(255,255,255,.07) 38%, transparent 68%, rgba(255,255,255,.16));
-      pointer-events: none;
-    }
-
-    .hero-actions .liquid-glass-group .liquid-glass-btn {
-      position: relative;
-      z-index: 2;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 46px;
-      padding: 0 17px;
-      border: 1px solid transparent;
-      border-radius: 999px;
-      color: rgba(255,255,255,.84);
-      background: transparent;
-      text-decoration: none;
-      white-space: nowrap;
-      font: inherit;
-      font-size: 13px;
-      font-weight: 700;
-      text-shadow: 0 1px 7px rgba(0,0,0,.3);
-      transform: translate3d(0,0,0) scale(1);
-      transform-origin: center center;
-      transition: transform .42s cubic-bezier(.22,1,.36,1), color .34s ease, text-shadow .34s ease;
-      will-change: transform;
-      -webkit-font-smoothing: antialiased;
-      -webkit-tap-highlight-color: transparent;
-    }
-
-    .hero-actions .liquid-glass-group .liquid-glass-btn:hover,
-    .hero-actions .liquid-glass-group .liquid-glass-btn.is-glass-active {
-      color: #fff;
-      text-shadow: 0 1px 9px rgba(0,0,0,.38);
-      transform: translate3d(0,0,0) scale(1.085);
-    }
-
-    .hero-actions .liquid-glass-group .liquid-glass-btn:active { color: #fff; }
-
-    .hero-actions .liquid-glass-group .liquid-glass-btn:focus-visible {
-      outline: 2px solid rgba(255,255,255,.8);
-      outline-offset: -3px;
-    }
-
-    @media (max-width: 550px) {
-      .hero-actions .liquid-glass-group { gap: 2px; padding: 4px; max-width: 100%; }
-      .hero-actions .liquid-glass-group .liquid-glass-indicator { top: 0; height: 42px; }
-      .hero-actions .liquid-glass-group .liquid-glass-btn { min-height: 42px; padding: 0 10px; font-size: 11px; }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      .hero-actions .liquid-glass-group .liquid-glass-indicator { transition: opacity .15s ease; }
-      .hero-actions .liquid-glass-group .liquid-glass-btn { transition: none; }
-    }
-
     .hero-right {
       position: relative;
       display: flex;
@@ -386,13 +284,28 @@
       box-shadow: 0 20px 50px rgba(0,0,0,.45);
     }
 
-    .project-number { color: #ff161e; font-size: 22px; font-weight: 800; display: block; }
-    .project-text { margin-top: 5px; color: #aaa; font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; }
+    .project-number {
+      color: #ff161e;
+      font-size: 22px;
+      font-weight: 800;
+      display: block;
+    }
+
+    .project-text {
+      margin-top: 5px;
+      color: #aaa;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
 
     @media (max-width: 900px) {
       .new-hero { padding: 70px 25px; }
       .new-hero::before {
-        left: 0; top: 48%; bottom: 0;
+        left: 0;
+        top: 48%;
+        bottom: 0;
         -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 22%);
         mask-image: linear-gradient(to bottom, transparent 0%, #000 22%);
       }
@@ -416,11 +329,19 @@
       .image-role { right: 22px; bottom: 40px; }
     }
 
+    /* =================================
+       SMOOTH 6% HOVER EFFECT FOR CARDS
+       ================================= */
+
     .card-grid > *,
     .portfolio-grid > *,
     .pricing-grid > *,
     .testimonial-grid > * {
-      transition: transform .35s cubic-bezier(.22,1,.36,1), box-shadow .35s ease, border-color .35s ease, background .35s ease;
+      transition:
+        transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+        box-shadow 0.35s ease,
+        border-color 0.35s ease,
+        background 0.35s ease;
       transform-origin: center;
       will-change: transform;
     }
@@ -430,21 +351,44 @@
     .pricing-grid > *:hover,
     .testimonial-grid > *:hover {
       transform: translateY(-5px) scale(1.06);
-      border-color: rgba(255,20,30,.65);
-      box-shadow: 0 16px 35px rgba(0,0,0,.38), 0 12px 28px rgba(237,17,27,.20), 0 0 20px rgba(255,20,30,.12);
+      border-color: rgba(255, 20, 30, 0.65);
+      box-shadow:
+        0 16px 35px rgba(0, 0, 0, 0.38),
+        0 12px 28px rgba(237, 17, 27, 0.20),
+        0 0 20px rgba(255, 20, 30, 0.12);
       position: relative;
       z-index: 2;
     }
 
+    /* Keep the existing subtle service-card highlight */
     .card-grid > *:hover {
-      background: linear-gradient(145deg, rgba(255,255,255,.045), rgba(255,255,255,.018));
+      background: linear-gradient(
+        145deg,
+        rgba(255,255,255,0.045),
+        rgba(255,255,255,0.018)
+      );
     }
 
+    /* Respect reduced-motion accessibility settings */
     @media (prefers-reduced-motion: reduce) {
-      .card-grid > *, .portfolio-grid > *, .pricing-grid > *, .testimonial-grid > * { transition: none; }
-      .card-grid > *:hover, .portfolio-grid > *:hover, .pricing-grid > *:hover, .testimonial-grid > *:hover { transform: none; }
+      .card-grid > *,
+      .portfolio-grid > *,
+      .pricing-grid > *,
+      .testimonial-grid > * {
+        transition: none;
+      }
+
+      .card-grid > *:hover,
+      .portfolio-grid > *:hover,
+      .pricing-grid > *:hover,
+      .testimonial-grid > *:hover {
+        transform: none;
+      }
     }
 
+
+
+    /* Motion Graphic Creation video section */
     .motion-section { padding-top: 80px; padding-bottom: 80px; }
     .motion-video-card {
       width: 100%; max-width: 1200px; margin: 34px auto 0;
@@ -452,7 +396,10 @@
       border-radius: 22px; background: linear-gradient(145deg,rgba(255,255,255,.07),rgba(255,255,255,.018));
       box-shadow: 0 24px 65px rgba(0,0,0,.35); overflow: hidden;
     }
-    .motion-video-frame { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #050505; border-radius: 14px; overflow: hidden; }
+    .motion-video-frame {
+      position: relative; width: 100%; aspect-ratio: 16 / 9;
+      background: #050505; border-radius: 14px; overflow: hidden;
+    }
     .motion-video-frame video { display:block; width:100%; height:100%; object-fit:contain; background:#050505; }
     .motion-video-note { margin: 15px 4px 3px; color:#929292; font-size:12px; line-height:1.6; }
     .motion-video-note strong { color:#ff2028; }
@@ -462,32 +409,64 @@
       .motion-video-frame { border-radius:10px; }
     }
 
-    .vertical-videos-section { padding-top: 35px; padding-bottom: 80px; }
+
+    /* Three portrait video slots (1080x1920 / 9:16), with no visible titles */
+    .vertical-videos-section {
+      padding-top: 35px;
+      padding-bottom: 80px;
+    }
     .vertical-videos-grid {
-      width: 100%; max-width: 1200px; margin: 0 auto;
-      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 22px; align-items: start;
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+      align-items: start;
     }
     .vertical-video-card {
-      min-width: 0; padding: 8px; overflow: hidden;
-      border: 1px solid rgba(255,255,255,.12); border-radius: 18px;
+      min-width: 0;
+      padding: 8px;
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 18px;
       background: linear-gradient(145deg,rgba(255,255,255,.06),rgba(255,255,255,.015));
       box-shadow: 0 20px 50px rgba(0,0,0,.32);
       transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
     }
     .vertical-video-card:hover {
-      transform: translateY(-4px); border-color: rgba(255,20,30,.5);
+      transform: translateY(-4px);
+      border-color: rgba(255,20,30,.5);
       box-shadow: 0 15px 38px rgba(0,0,0,.4), 0 0 18px rgba(255,20,30,.08);
     }
-    .vertical-video-frame { width: 100%; aspect-ratio: 9 / 16; overflow: hidden; border-radius: 11px; background: #050505; }
-    .vertical-video-frame video { display:block; width:100%; height:100%; object-fit:contain; background:#050505; }
-    @media (max-width:760px) {
-      .vertical-videos-grid { grid-template-columns: 1fr; max-width: 430px; gap: 20px; }
+    .vertical-video-frame {
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      overflow: hidden;
+      border-radius: 11px;
+      background: #050505;
+    }
+    .vertical-video-frame video {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      background: #050505;
+    }
+    @media (max-width: 760px) {
+      .vertical-videos-grid {
+        grid-template-columns: 1fr;
+        max-width: 430px;
+        gap: 20px;
+      }
       .vertical-videos-section { padding-top: 25px; padding-bottom: 55px; }
     }
+
   </style>
 
   <style id="before-after-fix">
+    /* Keep both comparison images at the same full size; reveal the BEFORE
+       image by clipping it, never by shrinking its width. */
     .compare {
       --compare-position: 50%;
       position: relative;
@@ -528,6 +507,7 @@
       pointer-events: none !important;
     }
   </style>
+
 </head>
 
 <body>
@@ -547,6 +527,7 @@
   <header class="nav">
     <a class="logo" href="#home">Shahzaib<span>.</span></a>
     <button class="menu-btn" aria-label="Open menu"><span></span><span></span><span></span></button>
+
     <nav class="nav-links">
       <a href="#home">Home</a>
       <a href="#about">About</a>
@@ -560,39 +541,67 @@
   </header>
 
   <main>
+    <!-- NEW HERO -->
     <section id="home" class="new-hero">
       <div class="new-hero-container">
+
         <div class="hero-left">
           <h1 class="hero-name">Shahzaib</h1>
-          <h2 class="hero-title">Professional Video<br><span>Editor</span></h2>
+
+          <h2 class="hero-title">
+            Professional Video
+            <br>
+            <span>Editor</span>
+          </h2>
+
           <div class="experience-badge">10+ YEARS EXPERIENCE</div>
-          <div class="hero-services"><strong>Cinematic Editing</strong> • Color Grading • Motion Graphics</div>
-          <div class="hero-meta">VIDEO EDITING • PROPERTY PROMOTIONS • BRAND MARKETING • INFLUENCER COLLABORATIONS</div>
+
+          <div class="hero-services">
+            <strong>Cinematic Editing</strong>
+            • Color Grading • Motion Graphics
+          </div>
+
+          <div class="hero-meta">
+            VIDEO EDITING • PROPERTY PROMOTIONS • BRAND MARKETING • INFLUENCER COLLABORATIONS
+          </div>
+
           <div class="hero-actions">
             <a href="#contact" class="hero-btn hero-btn-primary">HIRE ME</a>
-            <div class="liquid-glass-group" aria-label="Portfolio navigation">
-              <span class="liquid-glass-indicator" aria-hidden="true"></span>
-              <a href="#portfolio" class="liquid-glass-btn">▶ &nbsp; PORTFOLIO</a>
-              <a href="#portfolio" class="liquid-glass-btn">SHOWREEL</a>
-              <a href="#color" class="liquid-glass-btn">☷ &nbsp; BEFORE & AFTER</a>
-            </div>
+
+            <a href="#portfolio" class="hero-btn hero-btn-outline">
+              ▶ &nbsp; PORTFOLIO
+            </a>
+
+            <a href="#portfolio" class="hero-link">SHOWREEL</a>
+
+            <a href="#color" class="hero-link">☷ &nbsp; BEFORE & AFTER</a>
           </div>
         </div>
 
         <div class="hero-right">
           <div class="hero-image-card">
+
             <div class="hero-image-wrap">
-              <img src="assets/profile.jpg" alt="Shahzaib Professional Video Editor" class="hero-image">
+              <img
+                src="assets/profile.jpg"
+                alt="Shahzaib Professional Video Editor"
+                class="hero-image"
+              >
+
               <div class="hero-image-overlay"></div>
+
               <div class="image-name">SHAHZAIB</div>
               <div class="image-role">PROFESSIONAL VIDEO EDITOR</div>
             </div>
+
             <div class="project-card">
               <span class="project-number">300+</span>
               <div class="project-text">Projects Delivered</div>
             </div>
+
           </div>
         </div>
+
       </div>
     </section>
 
@@ -601,8 +610,10 @@
         <span>01 / ABOUT</span>
         <h2>Experience that makes every frame matter.</h2>
       </div>
+
       <div class="about-copy reveal">
         <p>I’m Shahzaib, a professional video editor with more than 10 years of experience creating cinematic, engaging and conversion-focused content for creators, brands and businesses.</p>
+
         <div class="skill-grid">
           <span>Adobe Premiere Pro</span><span>Adobe Photoshop</span><span>Adobe After Effects</span><span>Adobe Audition</span>
           <span>AI Video Animation</span><span>AI Thumbnail Design</span><span>Manual Thumbnail Design</span><span>Color Grading</span>
@@ -612,12 +623,14 @@
       </div>
     </section>
 
+    <!-- MOTION GRAPHIC CREATION VIDEO: place your 1920x1080, 1-minute video at assets/motion-graphic-creation.mp4 -->
     <section id="motion-graphics" class="section motion-section">
       <div class="section-heading reveal">
         <span>02 / MOTION GRAPHICS</span>
         <h2>Motion Graphic Creation</h2>
         <p>A one-minute showcase of motion graphics and animation.</p>
       </div>
+
       <div class="motion-video-card reveal">
         <div class="motion-video-frame">
           <video controls preload="metadata" playsinline poster="assets/motion-graphic-poster.jpg" aria-label="Motion Graphic Creation video">
@@ -628,6 +641,8 @@
       </div>
     </section>
 
+
+    <!-- THREE VERTICAL VIDEOS: save your 1080x1920 videos in assets/ using these filenames -->
     <section id="vertical-videos" class="section vertical-videos-section" aria-label="Vertical video portfolio">
       <div class="vertical-videos-grid">
         <div class="vertical-video-card">
@@ -638,6 +653,7 @@
             </video>
           </div>
         </div>
+
         <div class="vertical-video-card">
           <div class="vertical-video-frame">
             <video controls preload="metadata" playsinline aria-label="Vertical video 2">
@@ -646,6 +662,7 @@
             </video>
           </div>
         </div>
+
         <div class="vertical-video-card">
           <div class="vertical-video-frame">
             <video controls preload="metadata" playsinline aria-label="Vertical video 3">
@@ -660,9 +677,10 @@
     <section class="section grading" id="color">
       <div class="section-heading reveal">
         <span>02 / COLOR</span>
-        <h2>Before &amp; After</h2>
+        <h2>Before & After</h2>
         <p>Drag the handle to compare the original and cinematic grade.</p>
       </div>
+
       <div class="compare reveal">
         <div class="compare-after"></div>
         <div class="compare-before"></div>
@@ -702,6 +720,7 @@
         <span>06 / TESTIMONIALS</span>
         <h2>What clients say</h2>
       </div>
+
       <div class="testimonial-grid">
         <article class="testimonial reveal">
           <div class="stars">★★★★★</div>
@@ -709,12 +728,14 @@
           <strong>Asad Sheikh</strong>
           <small>Brand / Creator</small>
         </article>
+
         <article class="testimonial reveal">
           <div class="stars">★★★★★</div>
           <p>“Replace this text with a verified client testimonial that highlights quality, communication and results.”</p>
           <strong>Maria Rao</strong>
           <small>Business Owner</small>
         </article>
+
         <article class="testimonial reveal">
           <div class="stars">★★★★★</div>
           <p>“Your portfolio deserves social proof. Add real reviews here to build trust with new clients.”</p>
@@ -729,19 +750,23 @@
         <span>07 / FAQ</span>
         <h2>Frequently asked questions</h2>
       </div>
+
       <div class="faq">
         <details>
           <summary>How long does a video take?</summary>
           <p>Delivery depends on video length, complexity and package. The listed packages show typical delivery windows.</p>
         </details>
+
         <details>
           <summary>Do you offer revisions?</summary>
           <p>Yes. Revisions are included according to your selected package, with custom workflows available for larger projects.</p>
         </details>
+
         <details>
           <summary>Can you promote my business or property?</summary>
           <p>Yes. We offer complete promotional services, including professional property advertisement videos, female presenters for real estate marketing, influencer collaborations, YouTube vlog promotions, Facebook promotions, Instagram Reels, TikTok campaigns, and customized brand marketing solutions.</p>
         </details>
+
         <details>
           <summary>Can I request a custom package?</summary>
           <p>Absolutely. Contact me for a tailored editing or promotional package based on your content volume and goals.</p>
@@ -761,16 +786,17 @@
             Need More Than Video Editing? We also provide complete promotional solutions.
             <br><br>
             ✔ Professional Female Models for Property Advertisements<br>
-            ✔ Brand &amp; Product Promotions<br>
+            ✔ Brand & Product Promotions<br>
             ✔ Real Estate Marketing Campaigns<br>
             ✔ Social Media Influencer Marketing<br>
             ✔ YouTube Vlog Promotions<br>
             ✔ Facebook Page Promotions<br>
-            ✔ Instagram &amp; TikTok Promotions<br>
+            ✔ Instagram & TikTok Promotions<br>
             ✔ Million-View Promotional Campaigns
             <br><br>
             Whether you want to promote a property, business, brand, restaurant, housing society, or any product, we can help connect your promotion with high-performing content creators and deliver premium promotional videos. Contact us today for a custom marketing package.
           </p>
+
           <div class="contact-details">
             <a id="phoneLink" href="#"></a>
             <a id="emailLink" href="#"></a>
@@ -779,25 +805,9 @@
           </div>
         </div>
 
-        <!-- NETLIFY CONTACT FORM -->
-        <form class="contact-form reveal"
-              name="contact"
-              method="POST"
-              data-netlify="true"
-              netlify-honeypot="bot-field"
-              onsubmit="sendMessage(event)">
-
-          <input type="hidden" name="form-name" value="contact">
-
-          <div hidden>
-            <label>Do not fill this out:
-              <input name="bot-field">
-            </label>
-          </div>
-
-          <input id="formName" name="name" required placeholder="Your Name">
-
-          <input id="formEmail" name="email" type="email" required placeholder="Email Address">
+        <form class="contact-form reveal" onsubmit="sendMessage(event)">
+          <input id="formName" required placeholder="Your Name">
+          <input id="formEmail" type="email" required placeholder="Email Address">
 
           <select id="formService" name="service" required>
             <option value="Video Editing" selected>Video Editing</option>
@@ -812,7 +822,6 @@
             <option value="Audio Cleaner">Audio Cleaner</option>
             <option value="Other">Other</option>
           </select>
-
           <div class="service-dropdown" id="serviceDropdown">
             <button type="button" class="service-dropdown-trigger" id="serviceDropdownTrigger" aria-haspopup="listbox" aria-expanded="false">
               <span id="serviceDropdownValue">Video Editing</span>
@@ -821,13 +830,11 @@
             <div class="service-dropdown-menu" id="serviceDropdownMenu" role="listbox" aria-label="Select a service" hidden></div>
           </div>
 
-          <textarea id="formMessage" name="message" required rows="6" placeholder="Tell me about your project..."></textarea>
+          <textarea id="formMessage" required rows="6" placeholder="Tell me about your project..."></textarea>
 
-          <button class="btn btn-primary" type="submit" id="contactSubmit">Send Inquiry</button>
+          <button class="btn btn-primary" type="submit">Send Inquiry</button>
 
-          <p id="contactStatus" role="status" aria-live="polite" style="margin-top:12px;font-size:13px;"></p>
-
-          <small>Secure contact form · Your message will be submitted securely.</small>
+          <small>Secure contact form · Your email app will open to send the message.</small>
         </form>
       </div>
     </section>
@@ -838,6 +845,7 @@
       <div class="logo">Shahzaib<span>.</span></div>
       <p>Need property advertisements, influencer promotions, or brand marketing? Contact us for customized promotional packages tailored to your business goals.</p>
     </div>
+
     <div>
       <h4>Quick Links</h4>
       <a href="#services">Services</a>
@@ -845,15 +853,18 @@
       <a href="#pricing">Pricing</a>
       <a href="#contact">Contact</a>
     </div>
+
     <div>
       <h4>Social Media</h4>
       <div id="socialLinks" class="socials"></div>
     </div>
+
     <div>
       <h4>Legal</h4>
       <a href="#">Privacy Policy</a>
-      <a href="#">Terms &amp; Conditions</a>
+      <a href="#">Terms & Conditions</a>
     </div>
+
     <div class="copyright">
       © <span id="year"></span> Shahzaib. All rights reserved.
     </div>
@@ -865,11 +876,11 @@
     </svg>
     <span>WhatsApp</span>
   </a>
-
   <a href="#contact" class="floating hire">Hire Me</a>
   <button id="topBtn" class="top-btn" aria-label="Back to top">↑</button>
 
   <style>
+    /* Full WhatsApp contact button: recognizable icon plus complete label */
     #whatsappFloat.whatsapp {
       display: inline-flex;
       align-items: center;
@@ -895,12 +906,24 @@
     }
     #whatsappFloat span { display: inline; }
     @media (max-width: 550px) {
-      #whatsappFloat.whatsapp { min-width: 132px; height: 54px; padding: 0 15px; gap: 8px; font-size: 14px; }
-      #whatsappFloat .whatsapp-icon { width: 25px; height: 25px; flex-basis: 25px; }
+      #whatsappFloat.whatsapp {
+        min-width: 132px;
+        height: 54px;
+        padding: 0 15px;
+        gap: 8px;
+        font-size: 14px;
+      }
+      #whatsappFloat .whatsapp-icon {
+        width: 25px;
+        height: 25px;
+        flex-basis: 25px;
+      }
     }
   </style>
 
+
   <style id="contact-service-hover-effect">
+    /* Custom animated service list; the original select remains the form's real value. */
     .contact-form #formService {
       position: absolute !important;
       width: 1px !important;
@@ -930,16 +953,14 @@
     .service-dropdown-trigger[aria-expanded="true"] .service-dropdown-arrow { transform: rotate(180deg); }
     .service-dropdown-menu {
       position: absolute; top: calc(100% + 5px); left: 0; right: 0;
-      max-height: 270px; overflow-y: auto; padding: 5px;
+      max-height: 270px; overflow-y: auto; overflow-x: hidden; padding: 5px;
+      box-sizing: border-box;
       background: #191919; border: 1px solid rgba(255,255,255,.2); border-radius: 10px;
       box-shadow: 0 14px 35px rgba(0,0,0,.55); z-index: 1001;
       transform-origin: top center; animation: serviceMenuIn .22s ease both;
     }
     .service-dropdown-menu[hidden] { display: none !important; }
-    @keyframes serviceMenuIn {
-      from { opacity: 0; transform: translateY(-6px) scale(.985); }
-      to { opacity: 1; transform: translateY(0) scale(1); }
-    }
+    @keyframes serviceMenuIn { from { opacity: 0; transform: translateY(-6px) scale(.985); } to { opacity: 1; transform: translateY(0) scale(1); } }
     .service-dropdown-option {
       display: block; width: 100%; padding: 8px 11px; margin: 2px 0;
       border: 0; border-radius: 5px; text-align: left; cursor: pointer;
@@ -962,6 +983,7 @@
   </style>
 
   <style id="contact-service-dropdown-fix">
+    /* Keep every contact-form service option readable in Chrome on Windows */
     .contact-form #formService {
       color: #f5f5f5 !important;
       background-color: #191919 !important;
@@ -981,186 +1003,88 @@
   <script src="config.js"></script>
   <script src="script.js"></script>
 
-  <script id="before-after-fix-script">
-  (function () {
-    function initBeforeAfter() {
-      const compare = document.querySelector('.compare');
-      const range = document.getElementById('compareRange');
-      if (!compare || !range) return;
+<script id="before-after-fix-script">
+(function () {
+  function initBeforeAfter() {
+    const compare = document.querySelector('.compare');
+    const range = document.getElementById('compareRange');
+    if (!compare || !range) return;
 
-      function updateDivider() {
-        const value = Math.max(0, Math.min(100, Number(range.value) || 0));
-        compare.style.setProperty('--compare-position', value + '%');
-      }
-
-      range.addEventListener('input', updateDivider);
-      range.addEventListener('change', updateDivider);
-      updateDivider();
+    function updateDivider() {
+      const value = Math.max(0, Math.min(100, Number(range.value) || 0));
+      compare.style.setProperty('--compare-position', value + '%');
     }
 
-    if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', initBeforeAfter);
-    } else {
-      initBeforeAfter();
-    }
-  })();
-  </script>
+    range.addEventListener('input', updateDivider);
+    range.addEventListener('change', updateDivider);
+    updateDivider();
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initBeforeAfter);
+  } else {
+    initBeforeAfter();
+  }
+})();
+</script>
 
-  <script id="shared-liquid-glass-hover">
-  (function () {
-    function initSharedLiquidGlass() {
-      document.querySelectorAll('.liquid-glass-group').forEach(function (group) {
-        if (group.dataset.liquidReady === 'true') return;
-        group.dataset.liquidReady = 'true';
 
-        var indicator = group.querySelector('.liquid-glass-indicator');
-        var links = Array.from(group.querySelectorAll('.liquid-glass-btn'));
-        if (!indicator || !links.length) return;
+<script id="service-dropdown-hover-script">
+(function () {
+  function initServiceDropdown() {
+    const select = document.getElementById('formService');
+    const wrapper = document.getElementById('serviceDropdown');
+    const trigger = document.getElementById('serviceDropdownTrigger');
+    const valueLabel = document.getElementById('serviceDropdownValue');
+    const menu = document.getElementById('serviceDropdownMenu');
+    if (!select || !wrapper || !trigger || !valueLabel || !menu || wrapper.dataset.ready) return;
+    wrapper.dataset.ready = 'true';
 
-        var activeLink = null;
-        var frame = 0;
-
-        function moveTo(link) {
-          if (!link) return;
-          activeLink = link;
-          if (frame) cancelAnimationFrame(frame);
-
-          links.forEach(function (item) {
-            item.classList.toggle('is-glass-active', item === link);
-          });
-
-          frame = requestAnimationFrame(function () {
-            var groupRect = group.getBoundingClientRect();
-            var linkRect = link.getBoundingClientRect();
-            var left = linkRect.left - groupRect.left - group.clientLeft;
-            var top = (group.clientHeight - linkRect.height) / 2;
-
-            indicator.style.width = linkRect.width + 'px';
-            indicator.style.height = linkRect.height + 'px';
-            indicator.style.transform = 'translate3d(' + left + 'px,' + top + 'px,0)';
-            indicator.style.opacity = '1';
-          });
-        }
-
-        function hideIndicator() {
-          activeLink = null;
-          indicator.style.opacity = '0';
-          links.forEach(function (item) {
-            item.classList.remove('is-glass-active');
-          });
-        }
-
-        links.forEach(function (link) {
-          link.addEventListener('pointerenter', function (event) {
-            if (event.pointerType === 'touch') return;
-            moveTo(link);
-          });
-          link.addEventListener('focus', function () {
-            moveTo(link);
-          });
+    Array.from(select.options).forEach(function (option) {
+      const item = document.createElement('button');
+      item.type = 'button';
+      item.className = 'service-dropdown-option';
+      item.textContent = option.textContent;
+      item.setAttribute('role', 'option');
+      item.setAttribute('aria-selected', option.selected ? 'true' : 'false');
+      item.addEventListener('click', function () {
+        select.value = option.value;
+        valueLabel.textContent = option.textContent;
+        Array.from(menu.children).forEach(function (child) {
+          child.setAttribute('aria-selected', child === item ? 'true' : 'false');
         });
-
-        group.addEventListener('pointerleave', function (event) {
-          if (event.pointerType === 'touch') return;
-          hideIndicator();
-        });
-
-        group.addEventListener('focusout', function (event) {
-          if (!group.contains(event.relatedTarget)) hideIndicator();
-        });
-
-        window.addEventListener('resize', function () {
-          if (activeLink) moveTo(activeLink);
-        }, { passive: true });
-
-        if (window.ResizeObserver) {
-          var observer = new ResizeObserver(function () {
-            if (activeLink) moveTo(activeLink);
-          });
-          observer.observe(group);
-        }
+        select.dispatchEvent(new Event('change', { bubbles: true }));
+        closeMenu();
+        trigger.focus();
       });
+      menu.appendChild(item);
+    });
+
+    function openMenu() {
+      menu.hidden = false;
+      trigger.setAttribute('aria-expanded', 'true');
     }
-
-    if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', initSharedLiquidGlass);
-    } else {
-      initSharedLiquidGlass();
+    function closeMenu() {
+      menu.hidden = true;
+      trigger.setAttribute('aria-expanded', 'false');
     }
-  })();
-  </script>
+    trigger.addEventListener('click', function () {
+      if (menu.hidden) openMenu(); else closeMenu();
+    });
+    document.addEventListener('click', function (event) {
+      if (!wrapper.contains(event.target)) closeMenu();
+    });
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape') closeMenu();
+    });
+    select.addEventListener('change', function () {
+      const selected = select.options[select.selectedIndex];
+      if (selected) valueLabel.textContent = selected.textContent;
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initServiceDropdown);
+  else initServiceDropdown();
+})();
+</script>
 
-  <script id="service-dropdown-hover-script">
-  (function () {
-    function initServiceDropdown() {
-      const select = document.getElementById('formService');
-      const wrapper = document.getElementById('serviceDropdown');
-      const trigger = document.getElementById('serviceDropdownTrigger');
-      const valueLabel = document.getElementById('serviceDropdownValue');
-      const menu = document.getElementById('serviceDropdownMenu');
-
-      if (!select || !wrapper || !trigger || !valueLabel || !menu || wrapper.dataset.ready) return;
-      wrapper.dataset.ready = 'true';
-
-      Array.from(select.options).forEach(function (option) {
-        const item = document.createElement('button');
-        item.type = 'button';
-        item.className = 'service-dropdown-option';
-        item.textContent = option.textContent;
-        item.setAttribute('role', 'option');
-        item.setAttribute('aria-selected', option.selected ? 'true' : 'false');
-
-        item.addEventListener('click', function () {
-          select.value = option.value;
-          valueLabel.textContent = option.textContent;
-
-          Array.from(menu.children).forEach(function (child) {
-            child.setAttribute('aria-selected', child === item ? 'true' : 'false');
-          });
-
-          select.dispatchEvent(new Event('change', { bubbles: true }));
-          closeMenu();
-          trigger.focus();
-        });
-
-        menu.appendChild(item);
-      });
-
-      function openMenu() {
-        menu.hidden = false;
-        trigger.setAttribute('aria-expanded', 'true');
-      }
-
-      function closeMenu() {
-        menu.hidden = true;
-        trigger.setAttribute('aria-expanded', 'false');
-      }
-
-      trigger.addEventListener('click', function () {
-        if (menu.hidden) openMenu();
-        else closeMenu();
-      });
-
-      document.addEventListener('click', function (event) {
-        if (!wrapper.contains(event.target)) closeMenu();
-      });
-
-      document.addEventListener('keydown', function (event) {
-        if (event.key === 'Escape') closeMenu();
-      });
-
-      select.addEventListener('change', function () {
-        const selected = select.options[select.selectedIndex];
-        if (selected) valueLabel.textContent = selected.textContent;
-      });
-    }
-
-    if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', initServiceDropdown);
-    } else {
-      initServiceDropdown();
-    }
-  })();
-  </script>
 </body>
 </html>
