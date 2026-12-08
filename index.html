@@ -822,13 +822,6 @@
             <option value="Audio Cleaner">Audio Cleaner</option>
             <option value="Other">Other</option>
           </select>
-          <div class="service-dropdown" id="serviceDropdown">
-            <button type="button" class="service-dropdown-trigger" id="serviceDropdownTrigger" aria-haspopup="listbox" aria-expanded="false">
-              <span id="serviceDropdownValue">Video Editing</span>
-              <span class="service-dropdown-arrow" aria-hidden="true">⌄</span>
-            </button>
-            <div class="service-dropdown-menu" id="serviceDropdownMenu" role="listbox" aria-label="Select a service" hidden></div>
-          </div>
 
           <textarea id="formMessage" required rows="6" placeholder="Tell me about your project..."></textarea>
 
@@ -922,65 +915,6 @@
   </style>
 
 
-  <style id="contact-service-hover-effect">
-    /* Custom animated service list; the original select remains the form's real value. */
-    .contact-form #formService {
-      position: absolute !important;
-      width: 1px !important;
-      height: 1px !important;
-      padding: 0 !important;
-      margin: -1px !important;
-      overflow: hidden !important;
-      clip: rect(0, 0, 0, 0) !important;
-      white-space: nowrap !important;
-      border: 0 !important;
-    }
-    .service-dropdown { position: relative; width: 100%; z-index: 20; }
-    .service-dropdown-trigger {
-      width: 100%; min-height: 54px; padding: 0 16px;
-      display: flex; align-items: center; justify-content: space-between;
-      gap: 12px; text-align: left; cursor: pointer;
-      color: #f5f5f5; background: #191919;
-      border: 1px solid rgba(255,255,255,.16); border-radius: 12px;
-      font: inherit; transition: border-color .25s ease, box-shadow .25s ease, background .25s ease;
-    }
-    .service-dropdown-trigger:hover,
-    .service-dropdown-trigger[aria-expanded="true"] {
-      border-color: rgba(237,17,27,.7);
-      box-shadow: 0 5px 18px rgba(237,17,27,.12);
-    }
-    .service-dropdown-arrow { color: #f5f5f5; font-size: 20px; line-height: 1; transition: transform .25s ease; }
-    .service-dropdown-trigger[aria-expanded="true"] .service-dropdown-arrow { transform: rotate(180deg); }
-    .service-dropdown-menu {
-      position: absolute; top: calc(100% + 5px); left: 0; right: 0;
-      max-height: 270px; overflow-y: auto; padding: 5px;
-      background: #191919; border: 1px solid rgba(255,255,255,.2); border-bottom: 0; border-radius: 10px;
-      box-shadow: 0 14px 35px rgba(0,0,0,.55); z-index: 1001;
-      transform-origin: top center; animation: serviceMenuIn .22s ease both;
-    }
-    .service-dropdown-menu[hidden] { display: none !important; }
-    @keyframes serviceMenuIn { from { opacity: 0; transform: translateY(-6px) scale(.985); } to { opacity: 1; transform: translateY(0) scale(1); } }
-    .service-dropdown-option {
-      display: block; width: 100%; padding: 8px 11px; margin: 2px 0;
-      border: 0; border-radius: 5px; text-align: left; cursor: pointer;
-      color: #f5f5f5; background: transparent; font: inherit;
-      transition: transform .22s ease, background-color .22s ease, color .22s ease, box-shadow .22s ease;
-    }
-    .service-dropdown-option:hover,
-    .service-dropdown-option:focus-visible {
-      color: #fff; background: #ed111b;
-      transform: translateX(3px) scale(1.015);
-      box-shadow: 0 4px 13px rgba(237,17,27,.28);
-      outline: none;
-    }
-    .service-dropdown-option[aria-selected="true"] { color: #fff; background: rgba(237,17,27,.22); }
-    .service-dropdown-option[aria-selected="true"]:hover { background: #ed111b; }
-    @media (prefers-reduced-motion: reduce) {
-      .service-dropdown-trigger, .service-dropdown-arrow, .service-dropdown-option { transition: none; }
-      .service-dropdown-menu { animation: none; }
-    }
-  </style>
-
   <style id="contact-service-dropdown-fix">
     /* Keep every contact-form service option readable in Chrome on Windows */
     .contact-form #formService {
@@ -1023,65 +957,6 @@
   } else {
     initBeforeAfter();
   }
-})();
-</script>
-
-
-<script id="service-dropdown-hover-script">
-(function () {
-  function initServiceDropdown() {
-    const select = document.getElementById('formService');
-    const wrapper = document.getElementById('serviceDropdown');
-    const trigger = document.getElementById('serviceDropdownTrigger');
-    const valueLabel = document.getElementById('serviceDropdownValue');
-    const menu = document.getElementById('serviceDropdownMenu');
-    if (!select || !wrapper || !trigger || !valueLabel || !menu || wrapper.dataset.ready) return;
-    wrapper.dataset.ready = 'true';
-
-    Array.from(select.options).forEach(function (option) {
-      const item = document.createElement('button');
-      item.type = 'button';
-      item.className = 'service-dropdown-option';
-      item.textContent = option.textContent;
-      item.setAttribute('role', 'option');
-      item.setAttribute('aria-selected', option.selected ? 'true' : 'false');
-      item.addEventListener('click', function () {
-        select.value = option.value;
-        valueLabel.textContent = option.textContent;
-        Array.from(menu.children).forEach(function (child) {
-          child.setAttribute('aria-selected', child === item ? 'true' : 'false');
-        });
-        select.dispatchEvent(new Event('change', { bubbles: true }));
-        closeMenu();
-        trigger.focus();
-      });
-      menu.appendChild(item);
-    });
-
-    function openMenu() {
-      menu.hidden = false;
-      trigger.setAttribute('aria-expanded', 'true');
-    }
-    function closeMenu() {
-      menu.hidden = true;
-      trigger.setAttribute('aria-expanded', 'false');
-    }
-    trigger.addEventListener('click', function () {
-      if (menu.hidden) openMenu(); else closeMenu();
-    });
-    document.addEventListener('click', function (event) {
-      if (!wrapper.contains(event.target)) closeMenu();
-    });
-    document.addEventListener('keydown', function (event) {
-      if (event.key === 'Escape') closeMenu();
-    });
-    select.addEventListener('change', function () {
-      const selected = select.options[select.selectedIndex];
-      if (selected) valueLabel.textContent = selected.textContent;
-    });
-  }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initServiceDropdown);
-  else initServiceDropdown();
 })();
 </script>
 
