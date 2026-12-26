@@ -3,12 +3,22 @@
    Change links, phone, email,
    profile image and content here.
    ========================= */
+
 const SITE_CONFIG = {
   name: "Shahzaib",
   phone: "0300-0943970",
   whatsapp: "923000943970",
   email: "Urdu805@gmail.com",
   profileImage: "assets/profile.jpg",
+
+  // Supabase public browser configuration.
+  // Use the Publishable key here, NEVER a secret/service_role key.
+  supabase: {
+    url: "https://vfygzjkjflzwvdiyhwzg.supabase.co",
+    publishableKey: "sb_publishable_XzNOu79HGg0V1RtErTq_eg_HJYhTWLA",
+    table: "inquiries"
+  },
+
   socials: {
     YouTube: "https://www.youtube.com/@Aarash-h5s",
     Facebook: "https://www.facebook.com/shahzaibve",
